@@ -5,7 +5,7 @@ config/
 
 
 # CSS personnel
-assets/css/style.css
+assets/
 
 # VS Code
 .vscode/
