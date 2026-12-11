@@ -1,5 +1,8 @@
 # Composer
 vendor/
+phpmail/
+config/
+
 
 # CSS personnel
 assets/
@@ -12,3 +15,4 @@ assets/
 
 # Fichiers bdd
 sql/
+*.sql
